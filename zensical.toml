@@ -1,19 +1,14 @@
 [project]
-site_url = "https://csharp.progdocs.com/"
-site_name = "Documentation"
+site_url = "https://csharp.progdocs.se/"
+site_name = "C# Snabbdokumentation"
 # site_description = "Your project description"
-# site_author = "Your name"
+site_author = "Mikael Bergström"
 
 # copyright = "Copyright &copy; 2026 Your name"
 
-# repo_url = "https://github.com/krank/csharp-ref"
-# repo_name = "krank/csharp-ref"
+repo_url = "https://github.com/krank/csharp-ref"
+repo_name = "krank/csharp-ref"
 # edit_uri = "edit/main/docs/"
-
-#nav = [
-#  { "Get started" = "index.md" },
-#  { "Markdown in 5min" = "markdown.md" },
-#]
 
 # extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
@@ -22,7 +17,7 @@ site_name = "Documentation"
 # variant = "classic"
 # custom_dir = "overrides"
 # favicon = "images/favicon.png"
-language = "en"
+language = "sv"
 features = [
   "announce.dismiss",
   # "content.action.edit",
@@ -35,7 +30,7 @@ features = [
   "content.tooltips",
   # "header.autohide",
   # "navigation.expand",
-  "navigation.footer",
+  # "navigation.footer",
   "navigation.indexes",
   "navigation.instant",
   "navigation.instant.prefetch",
@@ -78,14 +73,6 @@ scheme = "slate"
 toggle.icon = "lucide/moon"
 toggle.name = "Switch to system preference"
 
-# [[project.extra.social]]
-# icon = "fontawesome/brands/github"
-# link = "https://github.com/user/repo"
-
-# [[project.extra.social]]
-# icon = "fontawesome/brands/mastodon"
-# link = "https://fosstodon.org/@user"
-
 [project.markdown_extensions]
 abbr = {}
 admonition = {}
@@ -104,6 +91,7 @@ pymdownx.highlight.anchor_linenums = true
 pymdownx.highlight.line_spans = "__span"
 pymdownx.highlight.pygments_lang_class = true
 pymdownx.inlinehilite = {}
+pymdownx.snippets = {}
 pymdownx.keys = {}
 pymdownx.magiclink = {}
 pymdownx.mark = {}
@@ -119,3 +107,6 @@ pymdownx.tilde = {}
 
 [project.plugins.awesome-nav]
 enabled = true
+
+[project.extra]
+generator = false

@@ -18,7 +18,7 @@ b=tmp;
 ## Begränsa input
 
 <pre class="language-c#"><code class="lang-c#">string answer = ""; // Skapa en tom svarsvariabel
-/<a data-footnote-ref href="#user-content-fn-1">/ Loopa så länge svar varken är a eller b</a>
+// Loopa så länge svar varken är a eller b</a>
 while (answer != "a" &#x26;&#x26; answer != "b")
 {
   Console.Write("Välj a eller b:");
