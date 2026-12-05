@@ -1,2 +1,0 @@
-# MCGB Editor\*
-
