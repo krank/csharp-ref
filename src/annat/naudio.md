@@ -4,7 +4,7 @@ NAudio är ett bibliotek för att spela upp ljud, och som funkar i konsolen.
 
 ## Setup
 
-Lägg till [**NAudio**](https://www.nuget.org/packages/NAudio/) via [NuGet Gallery](../grundlaggande/anvaenda-bibliotek-using.md#nuget-gallery). Lägg också till **NAudio.Wasapi** om du gör det här i ett konsolprojekt.
+Lägg till [NuGet-biblioteket](../grundlaggande/anvaenda-bibliotek-using.md#externa-bibliotek-via-nuget)  [**NAudio**](https://www.nuget.org/packages/NAudio/). Lägg också till **NAudio.Wasapi** om du gör det här i ett konsolprojekt.
 
 Lägg till de ljudfiler du vill använda i din csproj som [resursfiler](../filhantering/resursfiler.md).
 
@@ -121,4 +121,3 @@ while (player.PlaybackState == PlaybackState.Playing)
   Console.WriteLine(reader.CurrentTime);
 }
 ```
-

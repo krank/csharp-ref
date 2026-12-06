@@ -39,7 +39,7 @@ Mappen som skapas av C# Dev Kit har följande struktur:
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFramework>net6.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
@@ -54,8 +54,8 @@ En csproj-fil är en XML-fil med information om C#-projektet. Varje bit informat
 Properties som är ifyllda från början:
 
 * **OutputType** – vilken sorts fil projektet ska kompileras till. Här: en exe-fil (körbar fil i windows).
-* **TargetFramework** – vilken version av dotnet / C# som ska användas. I exemplet är det dotnet 6.
-* **ImplicitUsings** – huruvida man vill använda [implicita usings](anvaenda-bibliotek-using.md#implicit-using-.net-6).
+* **TargetFramework** – vilken version av dotnet / C# som ska användas. I exemplet är det dotnet 11.
+* **ImplicitUsings** – huruvida man vill använda [implicita usings](anvaenda-bibliotek-using.md#implicit-usings).
 * **Nullable** – Dotnet 6 introducerar "nullable reference types", något som mestadels märks i att man får varningar vid vanliga strings… Enklaste lösningen att hantera detta är att helt enkelt stänga av Nullable genom att kommentera bort raden eller ändra "enable" till "disable".
 
 Man kan också lägga till fler properties, till exempel:
@@ -73,7 +73,7 @@ I en csproj används \<PropertyGroup>-element för att klumpa ihop egenskaper (p
 
 ### ItemGroup
 
-ItemGroup-element används för att gruppera properties som beskriver filer eller grupper av filer som ska inkluderas i projektet. Till exempel [externa bibliotek som lagts till via nuget](anvaenda-bibliotek-using.md#nuget-gallery) och [Resursfiler](../filhantering/resursfiler.md#losning-1-kopiera-filerna-automatiskt-till-malmappen).
+ItemGroup-element används för att gruppera properties som beskriver filer eller grupper av filer som ska inkluderas i projektet. Till exempel [externa bibliotek som lagts till via nuget](anvaenda-bibliotek-using.md#externa-bibliotek-via-nuget) och [Resursfiler](../filhantering/resursfiler.md).
 
 ```xml
   <ItemGroup>

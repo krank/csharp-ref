@@ -19,7 +19,7 @@ Skillnaden är att Images kan _redigeras_. Textures kan _ritas ut till skärmen_
 {% endhint %}
 
 {% hint style="info" %}
-**Observera** att alla bilder är [**resursfiler**](../../../filhantering/resursfiler.md). Det betyder att du måste[ krångla lite](../../../filhantering/resursfiler.md#losning-1-kopiera-filerna-automatiskt-till-malmappen) för att vara säker på att programmet kan hitta dem.&#x20;
+**Observera** att alla bilder är [**resursfiler**](../../../filhantering/resursfiler.md). Det betyder att du måste[ krångla lite](../../../filhantering/resursfiler.md#kopiera-filerna-automatiskt-till-malmappen) för att vara säker på att programmet kan hitta dem.
 {% endhint %}
 
 ## [Texture](texture.md)
@@ -31,6 +31,3 @@ En Texture är en bild som är sparad i grafikkortets minne (VRAM), och är redo
 En Image är en bild som är sparad i datorns arbetsminne (RAM), och kan redigeras på olika sätt.
 
 För att man ska kunna rita ut den till fönstret behöver man sedan konvertera den till en [texture](./#texture). Det gör man genom [LoadTextureFromImage](texture.md#loadtexturefromimage).
-
-
-
