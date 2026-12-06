@@ -149,9 +149,9 @@ class Hero : Character
 
 Här tar subklassens konstruktor emot två parametrar – name och hp – och skickar vidare värdet som lagras i parametern name till basklassens konstruktor.
 
-## Primära konstruktorer (.net 8)
+## Primära konstruktorer
 
-I dotnet 8 introduceras _primary constructors_ – de gör att man kan stoppa in parametervärden in i klassen utan att explicit skapa en konstruktor.
+_Primary constructors_ gör att man kan stoppa in parametervärden in i klassen utan att explicit skapa en konstruktor.
 
 ```csharp
 public class Enemy (string name, int hp)

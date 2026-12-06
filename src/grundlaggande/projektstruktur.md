@@ -16,7 +16,7 @@ Mappen som skapas av C# Dev Kit har följande struktur:
   * bin
   * csproj-fil
   * cs-filer
-* sln-fil
+* (sln- eller slnx-fil) - inte alltid med
 
 **.vscode** är en mapp som Vidual Studio Code skapar för att hålla reda på sina egna inställningar – till exempel när filer för körning och debuggning skapas, eller när man sedan ändrar i de filerna (internalConsole --> externalTerminal).
 
@@ -30,7 +30,7 @@ Mappen som skapas av C# Dev Kit har följande struktur:
 
 **cs-filerna** innehåller själva C#-källkoden.
 
-**sln-filen** är den fil som innehåller information om den _solution_ som skapats.
+**sln/slnx-filen** är den fil som innehåller information om den _solution_ som skapats. Numera skapas inte alltid en sådan, om det inte finns flera csproj-filer.
 
 ## C#-projekt (csproj)
 
@@ -85,9 +85,21 @@ ItemGroup-element används för att gruppera properties som beskriver filer elle
   </ItemGroup>
 ```
 
-## Dotnet-solutions (sln)
+## Dotnet-solutions (sln/slnx)
 
-{% code lineNumbers="true" %}
+Solution-filen innehåller en hel del information, där det viktigaste för oss är vilka projekt som ingår. I exemplet ingår ett enda projekt – "DemoProject".
+
+Sln är ett gammalt format som man håller på att pensionera; slnx är det nyare och mer kompakta formatet.
+
+{% code title="DemoProject.slnx" %}
+```xml
+<Solution>
+  <Project Path="DemoProject\DemoProject.csproj" Id="cc4f14da-8539-9c8d-4335-fac7807ebd75" />
+</Solution>
+```
+{% endcode %}
+
+{% code title="DemoProject.sln" lineNumbers="true" %}
 ```
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 16
@@ -112,5 +124,3 @@ Global
 EndGlobal
 ```
 {% endcode %}
-
-SLN-filen innehåller en hel del information, där det viktigaste för oss är vilka projekt som ingår. I exemplet ingår ett enda projekt – "DemoProject".
