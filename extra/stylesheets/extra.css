@@ -1,0 +1,15 @@
+.md-sidebar--primary .md-nav__link,
+.md-sidebar--primary .md-nav__item {
+  font-size: .6rem;
+  line-height: normal;
+}
+
+.md-sidebar--primary a.md-nav__link {
+  padding-top: .3rem;
+  padding-bottom: .3rem;
+}
+
+.md-sidebar--primary .md-nav__icon {
+  width: .72rem;
+  height: .72rem;
+}
