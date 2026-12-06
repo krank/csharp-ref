@@ -46,7 +46,7 @@ features = [
   # "toc.integrate",
 ]
 
-logo = "icons/csharp-logo.svg"
+logo = "assets/icons/csharp-logo.svg"
 
 # [project.theme.icon]
 # logo = "lucide/smile"
