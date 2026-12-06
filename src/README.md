@@ -1,5 +1,13 @@
 # C# snabbreferens
 
+{% hint style="warning" %}
+**OBSERVERA:** Eftersom GitBook börjat ta ganska saftigt betalt för att man ska få ha egna domäner där, så är den här sidan i lite flux just nu.
+
+Planen är att migrera helt till Github Pages, där det är gratis att ha egen domän. Det betyder dock att saker kommer se _lite_ annorlunda ut. Den tekniska förklaringen är att istället för GitBooks layout och design, så kommer de markdown-filer dokumentationen består av istället renderas av programmet Zensical. Och just nu pågår arbetet med att göra allt redo för flytten till GitHub och till Zensical.
+
+Tills domänen pekats om kan man testa den nya versionen av sidan på [https://krank.github.io/csharp-ref/](https://krank.github.io/csharp-ref/). Den gamla finns kvar på [https://krank23.gitbook.io/csharp-ref](https://krank23.gitbook.io/csharp-ref).
+{% endhint %}
+
 Detta är en hemsida med förenklade förklaringar och exempel för C# och Visual Studio Code. Tanken är att den ska kunna användas som referensverk för gymnasieelever som läser kurserna **Programmering 1** och **Programmering 2**.
 
 **Se även:**
