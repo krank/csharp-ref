@@ -32,7 +32,7 @@ Vad som inkluderas i serialiseringen är:
 * Publika [properties](../../../klasser-och-objektorientering/inkapsling-och-properties.md#properties) med publika get och set
 * Variabler och properties som det står \[JsonInclude] framför
 
-Om du ska deserialisera JSON-kod som du får från något annat ställe och inte designat själv, så behöver du vara noga med att **matcha namnet** på dina publika variabler/[properties ](../../../klasser-och-objektorientering/inkapsling-och-properties.md#properties)mot JSON-kodens. Serialiseringsprocessen är normalt känslig vad gäller stora och små bokstäver, men du kan ändra på detta (rekommenderas!).
+Om du ska deserialisera JSON-kod som du får från något annat ställe och inte designat själv, så behöver du vara noga med att **matcha namnet** på dina publika variabler/[properties ](../../../klasser-och-objektorientering/inkapsling-och-properties.md#properties)mot JSON-kodens. Serialiseringsprocessen är normalt känslig vad gäller stora och små bokstäver, men du kan ändra på detta via [JsonSerializerOptions](./#jsonserializeroptions) (rekommenderas!).
 
 {% tabs %}
 {% tab title="Pokemon.cs" %}
@@ -105,10 +105,6 @@ string json = JsonSerializer.Serialize<Pokemon>(poke, options);
 ```
 
 I JSON används oftast snake\_case, medan C# ju använder [camelCase eller PascalCase](../../../grundlaggande/namngivning.md#pascalcase-och-camelcase).
-
-{% hint style="warning" %}
-**OBS:** SnakeCaseLower introducerades i dotnet 8!
-{% endhint %}
 
 ## JsonSerializer.Deserialize<>() <a href="#jsonserializer.deserialize" id="jsonserializer.deserialize"></a>
 
