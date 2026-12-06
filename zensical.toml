@@ -1,6 +1,6 @@
 [project]
 site_url = "https://csharp.progdocs.se/"
-site_name = "C# Snabbdokumentation"
+site_name = "C# Snabbreferens"
 # site_description = "Your project description"
 site_author = "Mikael Bergström"
 
@@ -46,7 +46,7 @@ features = [
   # "toc.integrate",
 ]
 
-# logo = "assets/logo.png"
+logo = "icons/csharp-logo.svg"
 
 # [project.theme.icon]
 # logo = "lucide/smile"
