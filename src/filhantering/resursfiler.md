@@ -8,10 +8,12 @@ Ofta jobbar vi med filer som ska finnas i samma mapp som vårt program, eller i 
 
 Dessa letar programmet alltid efter i den nuvarande mappen (**current folder**). Vad som räknas som current folder varierar.
 
-* Använder man en utförlig launch.json (via t.ex. [Generate assets…](../lathund-skapa-projekt.md)) så är current folder **mappen csproj-filen ligger i**.
-* Använder man den ganska tomma default-launch-json-filen som C# Dev Kit numera skapar, så är current folder mappen som den kompilerade exe/dll-filen ligger i.
+* Har man uppdaterad dotnet och C# Dev Kit så bör det vara samma mapp som csproj-filen ligger i.
+* Annars kan det vara i mappen där exe/dll-filen hamnar när projektet kompileras; leta i bin-mappen och dess undermappar.
 
-## Lösning 1: Kopiera filerna automatiskt till målmappen
+Det är alltså väldigt bra om man kan se till så att de filer som behövs alltid automatiskt hamnar i rätt mapp.
+
+## Kopiera filerna automatiskt till målmappen
 
 Det här är **det rekommenderade sättet** att lösa problemet på.
 
@@ -33,7 +35,7 @@ Det här är **det rekommenderade sättet** att lösa problemet på.
 </Project>
 ```
 
-Lägg till en ny ItemGroup, till exempel direkt under den PropertyGroup som redan finns. I den nya ItemGroup:en lägger du in nya Content-element för de filer du vill ha med.&#x20;
+Lägg till en ny ItemGroup, till exempel direkt under den PropertyGroup som redan finns. I den nya ItemGroup:en lägger du in nya Content-element för de filer du vill ha med.
 
 ```xml
   <ItemGroup>
@@ -63,9 +65,3 @@ Gör så att mappen, inklusive alla undermappar och filer, kopieras:
     <Content Include="Assets\**\*.*" CopyToOutputDirectory="Always"/>
   </ItemGroup>
 ```
-
-## Lösning 2: Lägg filerna manuellt till målmappen
-
-* Lägg alla nödvändiga filer direkt till mappen där exe/dll:en ligger. Kör du dotnet 7 blir det i **bin\Debug\net7.0**.
-* Kom ihåg att inte ta bort mappen utan att vara säker på att du har kopior av filerna!
-* Kom ihåg att kopiera in samma filer i din exe-fils mapp när du [kompilerar för publicering](../kompilering-och-publicering.md)!
