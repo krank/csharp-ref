@@ -3,7 +3,7 @@
 För att du ska kunna skapa och kompilera C#-projekt behövs .NET SDK; ladda ner från [https://dotnet.microsoft.com/download](https://www.google.com/url?q=https%3A%2F%2Fdotnet.microsoft.com%2Fdownload\&sa=D\&sntz=1\&usg=AFQjCNEZyeRMV73INiktjzYkeKEh8y7vUQ) eller använd winget:
 
 ```powershell
-winget install Microsoft.DotNet.SDK.10
+winget install Microsoft.DotNet.SDK.11
 ```
 
 När du installerat; öppna terminalen / powershell och skriv:
@@ -44,7 +44,7 @@ brew install --cask dotnet-sdk
   * Om det inte funkar – då är dotnet inte installerat, och du bör kunna testa igen (förslagsvis via Homebrew).
   * Om det funkar – då är dotnet installerat, men systemet förstår inte var på hårddisken det ligger. Se nedan.
 * Kolla om dotnet finns med i systemets lista med mappar som det letar i efter filer att köra: `echo $path`. Se ifall /usr/local/share/dotnet finns med i listan.
-  * Om inte: \
+  * Om inte:\
     `cd /etc/paths.d` (går till mappen där infon ska läggas in)\
     `nano dotnet` (öppnar rätt fil i en texteditor)\
     lägg in `/usr/local/share/dotnet` i filen.\

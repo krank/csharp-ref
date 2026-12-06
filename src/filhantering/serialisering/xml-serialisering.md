@@ -44,7 +44,7 @@ public class Spaceship
 
 {% tab title="Spaceship.xml" %}
 {% code lineNumbers="true" %}
-```markup
+```xml
 <?xml version="1.0"?>
 <Spaceship xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
            xmlns:xsd="http://www.w3.org/2001/XMLSchema">
@@ -242,7 +242,7 @@ public class Fleet
 
 {% tab title="Fleet.xml" %}
 {% code lineNumbers="true" %}
-```markup
+```xml
 <?xml version="1.0"?>
 <Fleet xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
        xmlns:xsd="http://www.w3.org/2001/XMLSchema">
@@ -263,4 +263,3 @@ public class Fleet
 {% endcode %}
 {% endtab %}
 {% endtabs %}
-

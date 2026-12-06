@@ -1,12 +1,6 @@
 # Läsa och skriva
 
-## Att läsa data från en fil
-
-Börja med att lägga till System.IO högst upp bland de bibliotek som inkluderas.
-
-```csharp
-using System.IO;
-```
+## Att läsa från en fil
 
 ### ReadAllText()
 
@@ -40,7 +34,7 @@ Monkey
 
 så kommer contents-arrayen att ha tre strings i sig: Banana, Apple och Monkey.
 
-## Att skriva data till en fil
+## Att skriva till en fil
 
 Börja med att lägga till System.IO högst upp bland de bibliotek som inkluderas.
 

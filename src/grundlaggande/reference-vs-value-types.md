@@ -66,7 +66,7 @@ int b = a; // Kopierar stack-positionen som identifiern a pekar på
 
 <figure><img src="../.gitbook/assets/Stack-values-before-copy.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Stack-values-copy (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Stack-values-copy.png" alt=""><figcaption></figcaption></figure>
 
 {% code lineNumbers="true" %}
 ```csharp

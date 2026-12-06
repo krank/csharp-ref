@@ -60,7 +60,7 @@ Sök efter **workbench.experimental.modernUI** och kryssa ur rutan.
 
 Kryssa ur **workbench.layoutControl.enabled** för att få bort de fyra knapparna som ändrar fönsterlayouten, alltså de här:
 
-<figure><img src="../../.gitbook/assets/image (49).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (48).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -119,4 +119,3 @@ VS Code sparar alla inställningar i en [JSON-fil](../../filhantering/filformat/
 }
 ```
 {% endcode %}
-

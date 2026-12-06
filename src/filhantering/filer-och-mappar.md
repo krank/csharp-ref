@@ -1,11 +1,5 @@
 # Filer och mappar
 
-Alla dessa kräver att du först inkluderar System.IO i filen där du vill använda dem.
-
-```csharp
-using System.IO;
-```
-
 ## Filer
 
 ### File.Delete()

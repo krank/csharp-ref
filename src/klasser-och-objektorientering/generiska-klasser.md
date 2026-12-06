@@ -10,14 +10,6 @@ C# innehåller ett antal färdiga generiska klasser i form av "samlingar" – he
 
 Några exempel på generiska samlingar är [List](generiska-klasser.md#list), [Queue](generiska-klasser.md#queue), [PriorityQueue](generiska-klasser.md#priorityqueue), [Stack](generiska-klasser.md#stack), [HashSet ](generiska-klasser.md#hashset)och [Dictionary](generiska-klasser.md#dictionary).
 
-{% hint style="info" %}
-**OBS:** För att dessa ska fungera om du kör äldre versioner av dotnet (t.ex. dotnet 5), så behöver du skriva in följande högst upp i din kod:
-
-```csharp
-using System.Collections.Generic;
-```
-{% endhint %}
-
 ### Gemensamt för samlingar
 
 Nedanstående finns i de flesta samlingar – några saknas i Dictionary, som är lite av ett specialfall.
@@ -102,7 +94,7 @@ myList.Add("hej");
 
 #### Remove()
 
-Tar bort något från listan. När man tar bort något ur listan&#x20;
+Tar bort något från listan. När man tar bort något ur listan
 
 ```
 myList.Remove("hej");
@@ -142,7 +134,7 @@ int i = intList.Find(x => x > 3); // i blir 4
 
 #### FindLast()
 
-Fungerar som Find, men kollar igenom listan bakifrån  och returnerar därmed det _sista_ föremål som matchar kriteriet.
+Fungerar som Find, men kollar igenom listan bakifrån och returnerar därmed det _sista_ föremål som matchar kriteriet.
 
 ```csharp
 List<int> intList = [1, 2, 3, 4, 5];
@@ -326,7 +318,7 @@ class Node<T>
 ```
 {% endcode %}
 
-Ovanstående kod är en enkel nod i en s.k. länkad lista. I en länkad lista känner varje nod bara till "nästa nod".&#x20;
+Ovanstående kod är en enkel nod i en s.k. länkad lista. I en länkad lista känner varje nod bara till "nästa nod".
 
 Nu bestäms vilken datatyp variabeln value ska ha genom att den anges mellan <> när instansen skapas:
 
