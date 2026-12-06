@@ -4,17 +4,17 @@ Snippets är ett slags "genvägar" som gör det lättare att skriva kod snabbt. 
 
 Några inbyggda snippets:
 
-* cw = System.Console.WriteLine()
-* if = en if-sats
-* while = en while-loop
-* for = en for-loop
-* try = ett try-catch-block
-* ctor = en konstruktor
-* prop = en property
+* **cw** = System.Console.WriteLine()
+* **if** = en if-sats
+* **while** = en while-loop
+* **for** = en for-loop
+* **try** = ett try-catch-block
+* **ctor** = en konstruktor
+* **prop** = en property
 
-<img src="../../.gitbook/assets/image (12).png" alt="" data-size="original">&#x20;
+![](<../../.gitbook/assets/image (12).png>)
 
-<img src="../../.gitbook/assets/image (5).png" alt="" data-size="original">&#x20;
+![](<../../.gitbook/assets/image (5).png>)
 
 ## Lägga till egna snippets
 

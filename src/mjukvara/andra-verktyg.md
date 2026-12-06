@@ -5,3 +5,5 @@
   * t.ex: `brew install git`
 * Winget: Inbyggt i windows 10 och 11, enkelt sätt att installera saker i Windowsmiljö
   * t.ex: `winget install git.git`
+* [NClass](https://github.com/gbaychev/NClass/releases): Rita klassdiagram
+

@@ -8,8 +8,8 @@ Visual Studio Code är ganska nytt och inte ett lika "färdigt paket" som Visual
 * Uppdatera Visual Studio Code.
 * Kolla om du har Visual Studio 2017 eller 2019 installerad. Om du har det, starta Visual Studio Installer och _uppdatera_ Visual Studio.
   * Eller avinstallera Visual Studio 2017/2019 helt.
-* Dubbelkolla att [DotNet Core SDK](https://dotnet.microsoft.com/download) är installerat
-  * Du kan dubbelkolla att en tillräckligt ny version av DotNet Core SDK är installerat genom att öppna terminalen i Visual Studio Code och skriva "`dotnet --version`". Du bör få en siffra med en version, och du bör ha minst version 9.
+* Dubbelkolla att en ny version av [DotNet SDK](https://dotnet.microsoft.com/download) är installerad
+  * Du kan dubbelkolla att en tillräckligt ny version av DotNet SDK är installerat genom att öppna terminalen i Visual Studio Code och skriva "`dotnet --list-sdks`". Du bör få en siffra med en version, och du bör ha minst version 9.
 
 ## The nuclear option
 
@@ -24,7 +24,3 @@ Om ingenting fungerar så kan du testa en fullständig ominstallation.
   * Ta bort mappen .vscode
 
 Installera sedan DotNet Core SDK och Visual Studio Code igen, och de tillägg du vill ha.
-
-## Jag får ingen kodkomplettering i Unity!
-
-Ladda ner och installera [.NET Framework 4.7.1](https://dotnet.microsoft.com/download/dotnet-framework/thank-you/net471-developer-pack-offline-installer).
