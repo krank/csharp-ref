@@ -54,8 +54,8 @@ Man kan läsa mer om att skriva egna snippets [här](https://www.google.com/url?
 <pre class="language-json" data-title="csharp.json" data-line-numbers data-expandable="true"><code class="lang-json">{
   "Readline": {
 <strong>    "prefix": "cre",
-</strong><strong>    "body": "Console.ReadLine();"
-</strong>  },
+</strong>    "body": "Console.ReadLine();"
+  },
   "Writeline": {
     "prefix": "cw",
     "body": "Console.WriteLine($0);",
