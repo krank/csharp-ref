@@ -51,7 +51,7 @@ Man kan läsa mer om att skriva egna snippets [här](https://www.google.com/url?
 
 ### C\#
 
-{% code title="csharp.json" lineNumbers="true" %}
+{% code title="csharp.json" lineNumbers="true" expandable="true" %}
 ```json
 {
   "Readline": {
