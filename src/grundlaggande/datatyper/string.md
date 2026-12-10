@@ -6,7 +6,7 @@ En string är en text – en serie tecken efter varandra.
 string s = "Hello";
 ```
 
-## $ – interpolation
+## $ – interpolering
 
 Om man skriver $ framför en string, så kan man sedan stoppa in variabler och metodanrop och annat inuti måsvingar i stringen. Det som står innanför måsvingarna _utvärderas_ och blir en del av stringen.
 
@@ -247,4 +247,3 @@ string s2 = "123a45;
 bool b1 = s1.All(char.IsDigit); // b1 = true
 bool b2 = s2.All(char.IsDigit); // b2 = false
 ```
-

@@ -7,7 +7,6 @@ Lägg till dessa using-statements:
 {% code lineNumbers="true" %}
 ```csharp
 using System.Xml.Serialization;
-using System.IO;
 ```
 {% endcode %}
 
