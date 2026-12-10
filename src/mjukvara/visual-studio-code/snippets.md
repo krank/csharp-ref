@@ -51,13 +51,11 @@ Man kan läsa mer om att skriva egna snippets [här](https://www.google.com/url?
 
 ### C\#
 
-{% code title="csharp.json" lineNumbers="true" expandable="true" %}
-```json
-{
+<pre class="language-json" data-title="csharp.json" data-line-numbers data-expandable="true"><code class="lang-json">{
   "Readline": {
-    "prefix": "cre",
-    "body": "Console.ReadLine();"
-  },
+<strong>    "prefix": "cre",
+</strong><strong>    "body": "Console.ReadLine();"
+</strong>  },
   "Writeline": {
     "prefix": "cw",
     "body": "Console.WriteLine($0);",
@@ -91,9 +89,9 @@ Man kan läsa mer om att skriva egna snippets [här](https://www.google.com/url?
   "For-nested": {
     "prefix": "forn",
     "body": [
-      "for (int y = 0; y < $1; y++)",
+      "for (int y = 0; y &#x3C; $1; y++)",
       "{",
-      "  for (int x = 0; x < $2; x++)",
+      "  for (int x = 0; x &#x3C; $2; x++)",
       "  {",
       "    $0",
       "  }",
@@ -101,8 +99,7 @@ Man kan läsa mer om att skriva egna snippets [här](https://www.google.com/url?
     ]
   }
 }
-```
-{% endcode %}
+</code></pre>
 
 ### XML (för csproj)
 
